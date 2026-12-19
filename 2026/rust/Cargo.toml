@@ -7,4 +7,5 @@ edition = "2024"
 [dependencies]
 aoc_macro = { git = "https://github.com/rosengrenen/aoc_boilerplate" }
 aoc_util = { git = "https://github.com/rosengrenen/aoc_boilerplate" }
+itertools = "0.16.0"
 num = "0.4.3"
