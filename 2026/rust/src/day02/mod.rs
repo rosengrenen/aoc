@@ -1,5 +1,3 @@
-use std::{cmp::Ordering, collections::HashMap};
-
 use aoc_util::{Solver, SolverOutput};
 
 #[derive(Default)]

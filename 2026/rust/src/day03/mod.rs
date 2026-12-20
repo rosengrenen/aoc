@@ -1,8 +1,4 @@
-use std::{
-  cmp::Ordering,
-  collections::{HashMap, HashSet},
-  ops::Add,
-};
+use std::{cmp::Ordering, collections::HashSet, ops::Add};
 
 use aoc_util::{Solver, SolverOutput};
 
@@ -75,7 +71,7 @@ impl Add<Point> for Point {
 
 impl PartialOrd for Point {
   fn partial_cmp(&self, other: &Self) -> Option<Ordering> {
-    Some(self.cmp(&other))
+    Some(self.cmp(other))
   }
 }
 

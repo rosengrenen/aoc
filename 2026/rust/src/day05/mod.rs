@@ -99,12 +99,12 @@ fn parse_the_buttons(input: &str) -> Vec<Op> {
         return Op::Octalize;
       }
 
-      if op.starts_with("*") {
-        return Op::Mul(op[1..].parse().unwrap());
+      if let Some(mul) = op.strip_prefix("*") {
+        return Op::Mul(mul.parse().unwrap());
       }
 
-      if op.starts_with("/") {
-        return Op::Div(op[1..].parse().unwrap());
+      if let Some(div) = op.strip_prefix("/") {
+        return Op::Div(div.parse().unwrap());
       }
 
       if let Some((from, to)) = op.split_once("->") {

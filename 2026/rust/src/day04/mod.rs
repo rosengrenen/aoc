@@ -1,9 +1,3 @@
-use std::{
-  cmp::Ordering,
-  collections::{HashMap, HashSet},
-  ops::Add,
-};
-
 use aoc_util::{Solver, SolverOutput};
 use itertools::Itertools;
 
