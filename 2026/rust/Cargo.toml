@@ -8,4 +8,5 @@ edition = "2024"
 aoc_macro = { git = "https://github.com/rosengrenen/aoc_boilerplate" }
 aoc_util = { git = "https://github.com/rosengrenen/aoc_boilerplate" }
 itertools = "0.16.0"
+lazy-regex = "3.6.2"
 num = "0.4.3"
